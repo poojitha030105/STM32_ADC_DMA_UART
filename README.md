@@ -10,7 +10,6 @@ STM32F411 Black Pill – Timer triggered ADC with DMA and UART output
 2. Trigger ADC conversion on timer overflow
 3. Transfer ADC data using DMA
 4. Send ADC results via UART
-5. Display output on serial terminal (PuTTY)
 
 ## Hardware Used
 - STM32F411 Black Pill
@@ -28,7 +27,6 @@ STM32F411 Black Pill – Timer triggered ADC with DMA and UART output
 
 ## Tools
 - STM32CubeIDE
-- PuTTY
 - GitHub
 
 ## Notes
